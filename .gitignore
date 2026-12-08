@@ -1,0 +1,12 @@
+# Environnement et compilation
+.venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Fichiers de test : sample_heic/ vient du dépôt Nokia HEIF (licence propre, non redistribuée ici)
+# et tests/dossiers/ est généré par tests/creer_dossiers_test.py
+sample_heic/
+tests/dossiers/
